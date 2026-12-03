@@ -25,4 +25,4 @@ We kindly ask that you:
 
 ## PGP Key
 If you want to use encrypted communication, you should use our GPG Key.
-For sanity reasons, this key is included in a separate file ([calagopus/branding SECURITY-PGP.md](https://github.com/calagopus/branding/blob/main/SECURITY-PGP.md)).
+For sanity reasons, this key is included in a separate file ([calagopus/branding/SECURITY-PGP.md](https://github.com/calagopus/branding/blob/main/SECURITY-PGP.md)).
